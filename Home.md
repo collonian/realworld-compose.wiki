@@ -4,6 +4,7 @@ Welcome to the docker-compose-test wiki!
   * frontend
   * backend
 * backend 수정
+  * spring-profile 추가
   * table 추가 (flyway script)
     * article-history (id, article_id, created_at)
     * article-history-items (id, history_id, field, value)
