@@ -5,9 +5,11 @@ Welcome to the docker-compose-test wiki!
   * backend
 * backend 수정
   * table 추가 (flyway script)
+    * article-history (id, article_id, created_at)
+    * article-history-items (id, history_id, field, value)
   * history model 추가
-    * history (id, article_id, created_at)
-    * history-items (id, history_id, field, value)
+    * ArticleHistory
+    * ArticleHistoryItem
   * history repository 추가
   * history mapper 추가
   * history 저장 (on crud)
