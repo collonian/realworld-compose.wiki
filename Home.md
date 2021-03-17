@@ -19,6 +19,7 @@ Welcome to the docker-compose-test wiki!
 * docker-compose
   * [Docker compose](https://docs.docker.com/compose/)
   * 네트워크 설정
+    * [Docker compose/Network](https://docs.docker.com/compose/networking/#specify-custom-networks)
   * 개발용 설정
     * [Docker Compose from development to production](https://medium.com/softonic-eng/docker-compose-from-development-to-production-88000124a57c)
     * [Configure Docker project for different environments using Docker Compose 3](https://medium.com/vteam/configure-docker-project-for-different-environments-using-docker-compose-3-bfbef37d951c)
