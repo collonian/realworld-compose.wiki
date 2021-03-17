@@ -19,6 +19,8 @@ Welcome to the docker-compose-test wiki!
     * AOP 처리
   * history 조회 api 추가
   * history 조회 query 추가
+* Containerize
+  * frontend와 backend를 1개의 container image로 빌드
 * [Docker compose](https://docs.docker.com/compose/)
   * 네트워크 설정
     * [Docker networking overview](https://docs.docker.com/network/)
