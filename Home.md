@@ -15,9 +15,7 @@ Welcome to the docker-compose-test wiki!
   * history 저장 (on crud)
   * history 조회 api 추가
   * history 조회 query 추가
-* docker build
-* docker-compose
-  * [Docker compose](https://docs.docker.com/compose/)
+* [Docker compose](https://docs.docker.com/compose/)
   * 네트워크 설정
     * [Docker compose/Network](https://docs.docker.com/compose/networking/#specify-custom-networks)
   * 개발용 설정
