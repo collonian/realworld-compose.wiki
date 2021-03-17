@@ -4,7 +4,7 @@ Welcome to the docker-compose-test wiki!
   * frontend
   * backend
 * frontend 확인
-  * API_URL 변경하지 않음: containerize 하지만 front --> back 호출은 없음
+  * API_URL 변경하지 않음: containerize 하지만 front -- back 호출 proxy 처리하지 않음
 * backend 수정
   * spring-profile 추가
   * table 추가 (flyway script)
