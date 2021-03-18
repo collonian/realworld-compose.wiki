@@ -21,8 +21,7 @@ Welcome to the docker-compose-test wiki!
   * history 조회 query 추가
 * Containerize
   * frontend dockerbuild
-
-    [Using Docker and Yarn for Development](https://shemleong.medium.com/using-docker-and-yarn-for-development-2546e567ad2)
+    * [Using Docker and Yarn for Development](https://shemleong.medium.com/using-docker-and-yarn-for-development-2546e567ad2)
   * backend dockerbuild
 * docker-compose
   [Docker compose](https://docs.docker.com/compose/)
