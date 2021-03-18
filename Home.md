@@ -26,6 +26,8 @@ Welcome to the docker-compose-test wiki!
   * history 조회 query 추가
 
 * Containerize
+  * proxy   
+    nginx 웹 프록시 추가. backend route 조건 추가.
   * frontend dockerbuild
     * [Using Docker and Yarn for Development](https://shemleong.medium.com/using-docker-and-yarn-for-development-2546e567ad2)
     * [Using Docker Compose for NodeJS Development](https://www.cloudbees.com/blog/using-docker-compose-for-nodejs-development/)
@@ -43,7 +45,9 @@ Welcome to the docker-compose-test wiki!
     * [Understanding docker networking drivers use cases](https://www.docker.com/blog/understanding-docker-networking-drivers-use-cases/)
     * [Docker compose/Network](https://docs.docker.com/compose/networking/#specify-custom-networks)
     * [Docker Compose 네트워크](https://www.daleseo.com/docker-compose-networks/)
-  * local/dev/prod 설정
+  * dev/prod 설정   
+    dev: 소스코드 volumes mount, node_env=dev, db port 노출. remote debug 설정   
+    prod: 빌드결과 image 사용, node_env=prod, db port 노출 차단
     * [Share Compose configurations between files and projects](https://docs.docker.com/compose/extends/)
     * [Docker Compose from development to production](https://medium.com/softonic-eng/docker-compose-from-development-to-production-88000124a57c)
     * [Configure Docker project for different environments using Docker Compose 3](https://medium.com/vteam/configure-docker-project-for-different-environments-using-docker-compose-3-bfbef37d951c)
