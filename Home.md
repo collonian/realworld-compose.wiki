@@ -43,6 +43,8 @@ Welcome to the docker-compose-test wiki!
       * nginx proxy
       * when(/api/) then backend   
         otherwise frontend
+      * `/api/articles/feed` --> `/articles/feed` 설정   
+        `rewrite ^/api(/.*)$ $1 break;`
     * frontend
       * nginx image에서 vuejs 처리
     * backend
