@@ -26,8 +26,6 @@ Welcome to the docker-compose-test wiki!
   * history 조회 query 추가
 
 * Containerize
-  * proxy   
-    nginx 웹 프록시 추가. backend route 조건 추가.
   * frontend dockerbuild
     * [Using Docker and Yarn for Development](https://shemleong.medium.com/using-docker-and-yarn-for-development-2546e567ad2)
     * [Using Docker Compose for NodeJS Development](https://www.cloudbees.com/blog/using-docker-compose-for-nodejs-development/)
@@ -40,9 +38,10 @@ Welcome to the docker-compose-test wiki!
 
 * docker-compose   
   [Docker compose](https://docs.docker.com/compose/)   
+  nginx proxy: nginx proxy를 통해 frontend/backend 호출      
   dev: 소스코드 volumes mount, node_env=dev, db port 노출. remote debug 설정   
   prod: 빌드결과 image 사용, node_env=prod, db port 노출 차단   
-  db: docker-compose 파일 분리. 별도 network 설정.
+  db: docker-compose 파일 분리. 별도 network 설정
   * 네트워크 설정
     * [Docker networking overview](https://docs.docker.com/network/)
     * [Understanding docker networking drivers use cases](https://www.docker.com/blog/understanding-docker-networking-drivers-use-cases/)
