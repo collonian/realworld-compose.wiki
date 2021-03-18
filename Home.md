@@ -28,7 +28,7 @@ Welcome to the docker-compose-test wiki!
 * Containerize
   * frontend dockerbuild
   * backend dockerbuild
-  * refs.
+  * ref.
     * [Using Docker and Yarn for Development](https://shemleong.medium.com/using-docker-and-yarn-for-development-2546e567ad2)
     * [Using Docker Compose for NodeJS Development](https://www.cloudbees.com/blog/using-docker-compose-for-nodejs-development/)
     * [Dockerizing a React App](https://mherman.org/blog/dockerizing-a-react-app/)
