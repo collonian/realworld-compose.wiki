@@ -39,7 +39,7 @@ Welcome to the docker-compose-test wiki!
     * [Docker-Compose for local Spring Boot Development](https://stackoverflow.com/a/62205190)
 
 * docker-compose   
-  [Docker compose](https://docs.docker.com/compose/)dev/prod 설정   
+  [Docker compose](https://docs.docker.com/compose/)   
   dev: 소스코드 volumes mount, node_env=dev, db port 노출. remote debug 설정   
   prod: 빌드결과 image 사용, node_env=prod, db port 노출 차단   
   db: docker-compose 파일 분리. 별도 network 설정.
