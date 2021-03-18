@@ -1,8 +1,8 @@
 Welcome to the docker-compose-test wiki!
 
 * submodule 추가
-  * frontend (git@github.com:collonian/vue-realworld-example-app.git)
-  * backend (git@github.com:collonian/spring-boot-realworld-example-app.git)
+  * frontend (`git@github.com:collonian/vue-realworld-example-app.git`)
+  * backend (`git@github.com:collonian/spring-boot-realworld-example-app.git`)
 
 * frontend 확인
   * API_URL 변경하지 않음: containerize 하지만 front -- back 호출 proxy 처리하지 않음
