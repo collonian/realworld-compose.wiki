@@ -28,7 +28,7 @@ Welcome to the docker-compose-test wiki!
 * Containerize
   * frontend dockerbuild
   * backend dockerbuild
-    * wait-for-it.sh 추가할까? --> db를 외부 network에 생성. external container는 이미 서비스중이라고 가정.
+    * wait-for-it.sh 추가할까? --> db를 외부 network에 생성. external container는 정상 서비스중이라고 가정.
   * ref.
     * [Using Docker and Yarn for Development](https://shemleong.medium.com/using-docker-and-yarn-for-development-2546e567ad2)
     * [Using Docker Compose for NodeJS Development](https://www.cloudbees.com/blog/using-docker-compose-for-nodejs-development/)
