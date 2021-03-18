@@ -27,7 +27,8 @@ Welcome to the docker-compose-test wiki!
     * [Understanding docker networking drivers use cases](https://www.docker.com/blog/understanding-docker-networking-drivers-use-cases/)
     * [Docker compose/Network](https://docs.docker.com/compose/networking/#specify-custom-networks)
     * [Docker Compose 네트워크](https://www.daleseo.com/docker-compose-networks/)
-  * 개발용 설정
+  * dev/prod 설정
+    * [Share Compose configurations between files and projects](https://docs.docker.com/compose/extends/)
     * [Docker Compose from development to production](https://medium.com/softonic-eng/docker-compose-from-development-to-production-88000124a57c)
     * [Configure Docker project for different environments using Docker Compose 3](https://medium.com/vteam/configure-docker-project-for-different-environments-using-docker-compose-3-bfbef37d951c)
     * [Sample yaml](https://gist.github.com/raccoonyy/2db75b86f73bc0b337a0c2c3f94709a1)
