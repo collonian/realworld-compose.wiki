@@ -5,10 +5,11 @@ Welcome to the docker-compose-test wiki!
   * backend (`git@github.com:collonian/spring-boot-realworld-example-app.git`)
 
 * frontend 확인
-  * API_URL 변경하지 않음: containerize 하지만 front -- back 호출 proxy 처리하지 않음
+  * API_URL 변경하지 않음
+
 * backend 수정
-  * devtool을 넣어야 할까?
-  * spring-profile 추가
+  * devtool을 넣어야 할까? ---> 과제 요구사항 아님
+  * spring-profile 추가할까? ---> 과제 요구사항 아님
   * table 추가 (flyway script)
     * article-history (id, article_id, user_id, action_type, created_at)
     * article-history-items (id, history_id, field, value)
@@ -21,6 +22,7 @@ Welcome to the docker-compose-test wiki!
     * AOP 처리
   * history 조회 api 추가
   * history 조회 query 추가
+
 * Containerize
   * frontend dockerbuild
     * [Using Docker and Yarn for Development](https://shemleong.medium.com/using-docker-and-yarn-for-development-2546e567ad2)
@@ -31,7 +33,8 @@ Welcome to the docker-compose-test wiki!
   * backend dockerbuild
     * [Development environment in Spring Boot with Docker](https://medium.com/@lhartikk/development-environment-in-spring-boot-with-docker-734ad6c50b34)
     * [Docker-Compose for local Spring Boot Development](https://stackoverflow.com/a/62205190)
-* docker-compose
+
+* docker-compose   
   [Docker compose](https://docs.docker.com/compose/)
   * 네트워크 설정
     * [Docker networking overview](https://docs.docker.com/network/)
