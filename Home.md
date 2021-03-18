@@ -53,7 +53,6 @@ Welcome to the docker-compose-test wiki!
   * 환경 분리
     * dev
       * 소스코드 volumes mount
-      * node_env=dev. `yarn serve`에서 `BABEL_ENV=dev`로 설정중인데 node_env 설정 필요한가?
       * vue_app_port 8080. 수정할 것인가?
       * db port 노출? db용 docker-compose에서 dev용 파일 분리? -> db폴더 생성 후 docker-compose.yaml, docker-compose.dev.yaml 처리.
       * dev 환경에서 h2Db를 사용할까? --> dev에서 mysql db 사용. env.이용하여 설정
