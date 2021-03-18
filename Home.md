@@ -28,6 +28,7 @@ Welcome to the docker-compose-test wiki!
 * Containerize
   * frontend dockerbuild
   * backend dockerbuild
+    * wait-for-it.sh 추가할 것인가? --> db pod를 docker-compose에서 분리하여 처리
   * ref.
     * [Using Docker and Yarn for Development](https://shemleong.medium.com/using-docker-and-yarn-for-development-2546e567ad2)
     * [Using Docker Compose for NodeJS Development](https://www.cloudbees.com/blog/using-docker-compose-for-nodejs-development/)
