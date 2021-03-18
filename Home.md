@@ -24,6 +24,7 @@ Welcome to the docker-compose-test wiki!
     * [Using Docker and Yarn for Development](https://shemleong.medium.com/using-docker-and-yarn-for-development-2546e567ad2)
     * [Using Docker Compose for NodeJS Development](https://www.cloudbees.com/blog/using-docker-compose-for-nodejs-development/)
     * [Dockerizing a React App](https://mherman.org/blog/dockerizing-a-react-app/)
+    * [NodeJS: Making docker-compose Volumes Ignore the node_modules Directory](https://medium.com/@semur.nabiev/how-to-make-docker-compose-volumes-ignore-the-node-modules-directory-99f9ec224561)
   * backend dockerbuild
     * [Development environment in Spring Boot with Docker](https://medium.com/@lhartikk/development-environment-in-spring-boot-with-docker-734ad6c50b34)
     * [Docker-Compose for local Spring Boot Development](https://stackoverflow.com/a/62205190)
