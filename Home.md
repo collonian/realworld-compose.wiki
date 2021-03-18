@@ -41,8 +41,8 @@ Welcome to the docker-compose-test wiki!
     * proxy
       * nginx proxy
       * X-Forwarded-for header처리
-      * /api/ --> backend   
-        else frontend
+      * when(/api/) then backend   
+        otherwise frontend
     * frontend
       * nginx image에서 vuejs 처리
     * backend
