@@ -54,6 +54,7 @@ Welcome to the docker-compose-test wiki!
   * 환경 분리
     * dev: 소스코드 volumes mount, node_env=dev, db port 노출. remote debug 설정
     * prod: 빌드결과 image 사용, node_env=prod, db port 노출 차단
+    * .env 파일 사용할까?
   * ref.
     * [Docker compose](https://docs.docker.com/compose/)
     * 네트워크 설정
