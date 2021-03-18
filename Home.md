@@ -36,8 +36,7 @@ Welcome to the docker-compose-test wiki!
     * [Development environment in Spring Boot with Docker](https://medium.com/@lhartikk/development-environment-in-spring-boot-with-docker-734ad6c50b34)
     * [Docker-Compose for local Spring Boot Development](https://stackoverflow.com/a/62205190)
 
-* docker-compose   
-  [Docker compose](https://docs.docker.com/compose/)
+* docker-compose
   * services
     * proxy
       * nginx proxy를 이용하여 frontend/backend routing
@@ -52,6 +51,7 @@ Welcome to the docker-compose-test wiki!
     * dev: 소스코드 volumes mount, node_env=dev, db port 노출. remote debug 설정
     * prod: 빌드결과 image 사용, node_env=prod, db port 노출 차단
   * ref.
+    * [Docker compose](https://docs.docker.com/compose/)
     * 네트워크 설정
       * [Docker networking overview](https://docs.docker.com/network/)
       * [Understanding docker networking drivers use cases](https://www.docker.com/blog/understanding-docker-networking-drivers-use-cases/)
