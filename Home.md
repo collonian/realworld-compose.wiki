@@ -28,7 +28,8 @@ Welcome to the docker-compose-test wiki!
 * Containerize
   * frontend dockerbuild
   * backend dockerbuild
-    * wait-for-it.sh 추가할까? --> db를 외부 network에 생성. external container는 정상 서비스중이라고 가정.
+    * wait-for-it.sh 추가할까?   
+      --> db를 외부 network에 생성. external container는 정상 서비스중이라고 가정.
   * ref.
     * [Using Docker and Yarn for Development](https://shemleong.medium.com/using-docker-and-yarn-for-development-2546e567ad2)
     * [Using Docker Compose for NodeJS Development](https://www.cloudbees.com/blog/using-docker-compose-for-nodejs-development/)
@@ -56,9 +57,12 @@ Welcome to the docker-compose-test wiki!
     * dev
       * 소스코드 volumes mount
       * vue_app_port 8080. 수정할 것인가?
-      * db port 노출? db용 docker-compose에서 dev용 파일 분리? -> db폴더 생성 후 docker-compose.yaml, docker-compose.dev.yaml 처리.
-      * dev 환경에서 h2Db를 사용할까? --> dev에서 mysql db 사용. env.이용하여 설정
-      * remote debug 설정? --> java remote debug용 설정
+      * db port 노출? db용 docker-compose에서 dev용 파일 분리?   
+        -> db폴더 생성 후 docker-compose.yaml, docker-compose.override.yaml 처리.
+      * dev 환경에서 h2Db를 사용할까?   
+        --> dev에서 mysql db 사용. env.이용하여 설정
+      * remote debug 설정?   
+        --> java remote debug용 설정
     * prod
       * 빌드결과 image 사용
       * node_env=prod
