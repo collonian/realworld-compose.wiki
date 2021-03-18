@@ -29,7 +29,7 @@ Welcome to the docker-compose-test wiki!
   * frontend dockerbuild
   * backend dockerbuild
     * wait-for-it.sh 추가할까?   
-      --> db를 외부 network에 생성. external container는 정상 서비스중이라고 가정.
+      --> db를 외부 network에 생성. external network container는 정상 서비스중이라고 가정.
   * ref.
     * [Using Docker and Yarn for Development](https://shemleong.medium.com/using-docker-and-yarn-for-development-2546e567ad2)
     * [Using Docker Compose for NodeJS Development](https://www.cloudbees.com/blog/using-docker-compose-for-nodejs-development/)
@@ -53,6 +53,8 @@ Welcome to the docker-compose-test wiki!
     * db
       * docker-compose 파일 분리
       * 네트워크 설정 후 backend service가 연결할 수 있도록 처리
+      * db용 네트워크를 docker 명령으로 생성할 것인가?   
+        --> db용 docker-compose.yaml파일을 이용해서 생성
   * 환경 분리
     * dev
       * 소스코드 volumes mount
