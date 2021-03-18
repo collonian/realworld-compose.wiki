@@ -51,8 +51,17 @@ Welcome to the docker-compose-test wiki!
       * docker-compose 파일 분리
       * 네트워크 설정 후 backend service가 연결할 수 있도록 처리
   * 환경 분리
-    * dev: 소스코드 volumes mount, node_env=dev, db port 노출. remote debug 설정
-    * prod: 빌드결과 image 사용, node_env=prod, db port 노출 차단
+    * dev
+      * 소스코드 volumes mount
+      * node_env=dev
+      * node_port 3000 ?
+      * live-reload용 포트 노출?
+      * db port 노출? db용 docker-compose에서 dev용 파일 분리?
+      * remote debug 설정?
+    * prod
+      * 빌드결과 image 사용
+      * node_env=prod
+      * proxy port만 노출
     * .env 파일 사용할까?
   * ref.
     * [Docker compose](https://docs.docker.com/compose/)
