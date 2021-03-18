@@ -21,8 +21,11 @@ Welcome to the docker-compose-test wiki!
   * history 조회 query 추가
 * Containerize
   * frontend dockerbuild
+
+    [Using Docker and Yarn for Development](https://shemleong.medium.com/using-docker-and-yarn-for-development-2546e567ad2)
   * backend dockerbuild
-* [Docker compose](https://docs.docker.com/compose/)
+* docker-compose
+  [Docker compose](https://docs.docker.com/compose/)
   * 네트워크 설정
     * [Docker networking overview](https://docs.docker.com/network/)
     * [Understanding docker networking drivers use cases](https://www.docker.com/blog/understanding-docker-networking-drivers-use-cases/)
