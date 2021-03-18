@@ -53,9 +53,8 @@ Welcome to the docker-compose-test wiki!
   * 환경 분리
     * dev
       * 소스코드 volumes mount
-      * node_env=dev
-      * node_port 3000 ?
-      * live-reload용 포트 노출?
+      * node_env=dev. `yarn serve`에서 `BABEL_ENV=dev`로 설정중인데 node_env 설정 필요한가?
+      * vue_app_port 8080. 수정할 것인가?
       * db port 노출? db용 docker-compose에서 dev용 파일 분리?
       * remote debug 설정?
     * prod
