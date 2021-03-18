@@ -7,7 +7,7 @@ Welcome to the docker-compose-test wiki!
     `git submodule add git@github.com:collonian/spring-boot-realworld-example-app.git backend`
 
 * frontend 확인
-  * API_URL 변경하지 않음
+  * API_URL 변경하지 않음 (API 호출이 backend로 들어오지 않음.)
 
 * backend 수정
   * devtool을 넣어야 할까? ---> 과제 요구사항 아님
