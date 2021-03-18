@@ -9,7 +9,7 @@ Welcome to the docker-compose-test wiki!
   * devtool을 넣어야 할까?
   * spring-profile 추가
   * table 추가 (flyway script)
-    * article-history (id, article_id, user_id, created_at)
+    * article-history (id, article_id, user_id, action_type, created_at)
     * article-history-items (id, history_id, field, value)
   * history model 추가
     * ArticleHistory
