@@ -41,7 +41,6 @@ Welcome to the docker-compose-test wiki!
   * services
     * proxy
       * nginx proxy
-      * X-Forwarded-for header처리
       * when(/api/) then backend   
         otherwise frontend
     * frontend
