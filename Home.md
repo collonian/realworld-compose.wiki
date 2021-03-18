@@ -39,16 +39,16 @@ Welcome to the docker-compose-test wiki!
     * [Docker-Compose for local Spring Boot Development](https://stackoverflow.com/a/62205190)
 
 * docker-compose   
-  [Docker compose](https://docs.docker.com/compose/)
+  [Docker compose](https://docs.docker.com/compose/)dev/prod 설정   
+  dev: 소스코드 volumes mount, node_env=dev, db port 노출. remote debug 설정   
+  prod: 빌드결과 image 사용, node_env=prod, db port 노출 차단   
+  db: docker-compose 파일 분리. 별도 network 설정.
   * 네트워크 설정
     * [Docker networking overview](https://docs.docker.com/network/)
     * [Understanding docker networking drivers use cases](https://www.docker.com/blog/understanding-docker-networking-drivers-use-cases/)
     * [Docker compose/Network](https://docs.docker.com/compose/networking/#specify-custom-networks)
     * [Docker Compose 네트워크](https://www.daleseo.com/docker-compose-networks/)
-  * dev/prod 설정   
-    dev: 소스코드 volumes mount, node_env=dev, db port 노출. remote debug 설정   
-    prod: 빌드결과 image 사용, node_env=prod, db port 노출 차단   
-    db: docker-compose 파일 분리. 별도 network 설정.
+  * 환경별 설정
     * [Share Compose configurations between files and projects](https://docs.docker.com/compose/extends/)
     * [Docker Compose from development to production](https://medium.com/softonic-eng/docker-compose-from-development-to-production-88000124a57c)
     * [Configure Docker project for different environments using Docker Compose 3](https://medium.com/vteam/configure-docker-project-for-different-environments-using-docker-compose-3-bfbef37d951c)
