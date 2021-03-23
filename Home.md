@@ -21,7 +21,6 @@ Welcome to the docker-compose-test wiki!
   * history repository 추가
   * history mapper 추가
   * history 저장
-    * AOP 처리
   * history 조회 api 추가
   * history 조회 query 추가
 
